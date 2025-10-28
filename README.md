@@ -70,6 +70,17 @@ If you know about more interesting 3D data sources, please open issues with link
 - Saxony (lod1 + lod2)
   https://www.geodaten.sachsen.de/digitale-hoehenmodelle-3994.html
 
+## Hong Kong
+
+-  3D Spatial Data (Series: 3D-BIT00)
+  https://www.landsd.gov.hk/en/survey-mapping/mapping/3d-mapping.html
+
+- Building with height 
+  https://portal.csdi.gov.hk/geoportal/#metadataInfoPanel
+  
+- 3D Pedestrian Network
+  https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-pedestrian-network
+
 ## Netherlands
 
 - Rotterdam (lod2 + texture)
@@ -113,7 +124,10 @@ If you know about more interesting 3D data sources, please open issues with link
 - Portland (footprints + height)
 https://gis-pdx.opendata.arcgis.com/datasets/1078959662ce49cca059fe2f8930c194_48
 
-
+## uk
+- Geology
+  https://www.bgs.ac.uk/download/uk3d-3d-shapefiles/
+  
 # OpenStreetMap - Buildings
 
 https://wiki.openstreetmap.org/wiki/Simple_3D_buildings
